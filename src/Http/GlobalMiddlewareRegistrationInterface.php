@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Bone\Contrtacts\Http;
+namespace Bone\Http;
 
 
 use Bone\Contracts\Container\ContainerInterface;
