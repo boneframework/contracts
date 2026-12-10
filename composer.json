@@ -20,5 +20,10 @@
             "Bone\\Contracts\\":"src/Contracts",
             "Bone\\View\\":"src/View"
         }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.x-dev"
+        }
     }
 }
