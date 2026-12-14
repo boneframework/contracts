@@ -19,7 +19,7 @@
         "psr-4":{
             "Bone\\Contracts\\":"src/Contracts",
             "Bone\\Http\\":"src/Http",
-            "Bone\\View\\":"src/View",
+            "Bone\\View\\":"src/View"
         }
     },
     "extra": {
