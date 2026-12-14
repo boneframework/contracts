@@ -18,6 +18,7 @@
     "autoload":{
         "psr-4":{
             "Bone\\Contracts\\":"src/Contracts",
+            "Bone\\Http\\":"src/Http",
             "Bone\\View\\":"src/View"
         }
     },

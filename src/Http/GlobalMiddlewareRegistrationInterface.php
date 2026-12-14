@@ -2,10 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Bone\Contrtacts\Http;
+namespace Bone\Http;
 
-
-use Bone\Contracts\Container\ContainerInterface;
+use Barnacle\Container;
 
 interface GlobalMiddlewareRegistrationInterface extends MiddlewareRegistrationInterface
 {
@@ -16,5 +15,5 @@ interface GlobalMiddlewareRegistrationInterface extends MiddlewareRegistrationIn
      * e.g. if a middleware is disabled in package config php file, like i18n for instance
      * @return array
      */
-    public function getGlobalMiddleware(ContainerInterface $c): array;
+    public function getGlobalMiddleware(Container $c): array;
 }
